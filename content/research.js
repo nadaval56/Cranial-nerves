@@ -2,7 +2,7 @@
 // נוצר מ-PubMed E-utilities (סקירות, ניסויים ומטה-אנליזות מהשנה האחרונה, באנגלית, עם תקציר).
 // הכותרות בעברית הן תרגום חופשי שלנו; הקישור מוביל למאמר המקורי.
 
-export const RESEARCH_UPDATED = `2026-11-15`;
+export const RESEARCH_UPDATED = `2026-11-22`;
 
 export const RESEARCH = {
   olfactory: [
@@ -34,11 +34,11 @@ export const RESEARCH = {
     { pmid: `41190566`, he: `הטיית ראש ממושכת בשיתוק מולד של העצב הרביעי: ההשפעה על זרימת הדם בעורקי התרדמה`, en: `Impact of Long-term Abnormal Head Position on Carotid Artery Flow in Congenital Fourth Nerve Palsy`, journal: `Journal of pediatric ophthalmology and strabismus`, date: `מאי 2026`, kind: `מחקר` },
   ],
   trigeminal: [
+    { pmid: `43049822`, he: `ניתוח לשחרור לחץ מכלי דם בהשוואה לניתוחים אחרים בנוירלגיה טריגמינלית`, en: `Microvascular decompression compared with other surgical interventions for trigeminal neuralgia: A systematic review and meta-analysis`, journal: `Neurosurgical review`, date: `נובמבר 2026`, kind: `מטה-אנליזה` },
     { pmid: `43013145`, he: `הסיכון הסמוי: שכיחות, טיפול ותוצאות של הרפלקס הטריגמינו-קרדיאלי בניתוחי בסיס הגולגולת`, en: `The unseen risk: a systematic review of the incidence, management, and outcomes of the trigeminocardiac reflex in skull-base surgery`, journal: `Neurosurgical review`, date: `נובמבר 2026`, kind: `סקירה שיטתית` },
     { pmid: `42972164`, he: `קרינה ממוקדת לנוירלגיה טריגמינלית בשני צדי הפנים: סקירה שיטתית והצעה לטיפול בשלבים`, en: `Stereotactic radiosurgery for bilateral trigeminal neuralgia: A systematic review and proposed framework for staged treatment`, journal: `Neurosurgical review`, date: `נובמבר 2026`, kind: `סקירה שיטתית` },
     { pmid: `42568178`, he: `ניתוח לשחרור הלחץ שכלי דם מפעיל על העצב בנוירלגיה טריגמינלית: אנדוסקופ מול מיקרוסקופ`, en: `Endoscopic vs microscopic microvascular decompression for trigeminal neuralgia: a systematic review and meta-analysis`, journal: `British journal of neurosurgery`, date: `אוקטובר 2026`, kind: `מטה-אנליזה` },
     { pmid: `42484626`, he: `נוירלגיה טריגמינלית: מבוא לרופאי שיניים`, en: `Trigeminal neuralgia: a primer for dental practitioners`, journal: `Quintessence international`, date: `אוקטובר 2026`, kind: `סקירה` },
-    { pmid: `42839184`, he: `כמה יעילים ניתוחים לנוירלגיה טריגמינלית אצל חולי טרשת נפוצה?`, en: `The efficacy of surgical interventions for trigeminal neuralgia in multiple sclerosis: A systematic review`, journal: `Neurosurgical review`, date: `אוקטובר 2026`, kind: `סקירה שיטתית` },
   ],
   abducens: [
     { pmid: `42142158`, he: `האם סטרואידים משפרים את ההחלמה משיתוק העצב השישי ללא סיבה ידועה בילדים?`, en: `Do steroids improve outcomes of idiopathic sixth nerve palsy in children?`, journal: `Graefe's archive for clinical and experimental ophthalmology`, date: `נובמבר 2026`, kind: `מחקר` },
@@ -48,11 +48,11 @@ export const RESEARCH = {
     { pmid: `42287435`, he: `כמה אנשים חולים מדי שנה ביתר לחץ תוך-גולגולתי ללא סיבה ידועה? מחקר אוכלוסייה של 14 שנה`, en: `Incidence of idiopathic intracranial hypertension (IIH) in adults and children: a 14-year population-based study`, journal: `Journal of neurology`, date: `יוני 2026`, kind: `מחקר` },
   ],
   facial: [
+    { pmid: `43035053`, he: `חיבור העצב התת-לשוני לעצב הפנים אחרי פגיעה בעצב הפנים בניתוח שוואנומה וסטיבולרית`, en: `Hypoglossal-facial nerve anastomosis for facial nerve injury after vestibular schwannoma surgery: A systematic review and meta-analysis`, journal: `Journal of clinical neuroscience`, date: `ינואר 2027`, kind: `מטה-אנליזה` },
     { pmid: `42209391`, he: `טעויות באבחון שיתוק פנים היקפי`, en: `Diagnostic errors in peripheral facial palsy: A systematic review and meta-analysis`, journal: `European annals of otorhinolaryngology, head and neck diseases`, date: `ספטמבר 2026`, kind: `מטה-אנליזה` },
     { pmid: `42862379`, he: `שונות אנטומית בענף הצווארי של עצב הפנים`, en: `Anatomical variation in the cervical branch of the facial nerve: a systematic review`, journal: `Surgical and radiologic anatomy`, date: `אוקטובר 2026`, kind: `סקירה שיטתית` },
     { pmid: `42614731`, he: `שיתוק פנים היקפי: התקדמות ושאלות פתוחות, מהמנגנון ועד ניתוחי שחזור`, en: `Peripheral facial palsy: contemporary advances and unresolved debates in management from pathogenic mechanisms to tailored reconstruction`, journal: `Frontiers in neurology`, date: `2026`, kind: `סקירה` },
     { pmid: `42472928`, he: `פגיעה בחוש הטעם אחרי ניתוחי אוזן תיכונה: איך שיטת הניתוח משפיעה`, en: `Impact of surgical approach on taste dysfunction and quality of life in middle ear surgery: a systematic review and meta-analysis`, journal: `European archives of oto-rhino-laryngology`, date: `ספטמבר 2026`, kind: `מטה-אנליזה` },
-    { pmid: `42517166`, he: `רעלן הבוטולינום (בוטוקס) בשיתוק פנים היקפי: סקירה שיטתית והשלכות לשיקום`, en: `Botulinum toxin in peripheral facial paralysis: systematic review and rehabilitation perspectives`, journal: `European journal of physical and rehabilitation medicine`, date: `אוגוסט 2026`, kind: `סקירה שיטתית` },
   ],
   vestibulocochlear: [
     { pmid: `41739359`, he: `אובדן שמיעה עצבי: מנגנונים, אבחון וכיווני טיפול`, en: `Neural Hearing Loss: Mechanisms, Diagnosis and Treatment Horizons`, journal: `Journal of the Association for Research in Otolaryngology`, date: `אפריל 2026`, kind: `סקירה` },
@@ -62,11 +62,11 @@ export const RESEARCH = {
     { pmid: `41723407`, he: `גירוי חשמלי של עצב שיווי המשקל כטיפול בנדודי שינה`, en: `Electrical vestibular nerve stimulation as a novel therapeutic approach for insomnia: a systematic review and meta-analysis`, journal: `BMC psychiatry`, date: `פברואר 2026`, kind: `מטה-אנליזה` },
   ],
   glossopharyngeal: [
+    { pmid: `43039489`, he: `נוירלגיות של עצבי הגולגולת`, en: `Cranial Neuralgias`, journal: `Dental clinics of North America`, date: `ינואר 2027`, kind: `סקירה` },
     { pmid: `43026375`, he: `אילו כלי דם לוחצים על העצב בנוירלגיה של העצב הלשוני-לועי, ומה התוצאות אחרי ניתוח לשחרור הלחץ`, en: `Neurovascular conflict patterns in glossopharyngeal neuralgia: a systematic review and meta-analysis of offending vessels and outcomes after microvascular decompression`, journal: `Neurosurgical review`, date: `נובמבר 2026`, kind: `מטה-אנליזה` },
     { pmid: `41793136`, he: `טיפול בנוירלגיה של העצב הלשוני-לועי`, en: `Treatment of Glossopharyngeal Neuralgia: A Systematic Review`, journal: `Pain practice`, date: `מרץ 2026`, kind: `סקירה שיטתית` },
     { pmid: `41428184`, he: `ניתוח לשחרור הלחץ שכלי דם מפעיל על העצב בנוירלגיה של העצב הלשוני-לועי`, en: `Microvascular decompression in glossopharyngeal neuralgia: a systematic review and meta-analysis`, journal: `Acta neurologica Belgica`, date: `יוני 2026`, kind: `מטה-אנליזה` },
     { pmid: `40987863`, he: `שוואנומה (גידול שפיר במעטפת העצב) של העצב הלשוני-לועי: ביטויים וטיפול`, en: `An overview on manifestation and management of glossopharyngeal schwannoma: a systematic review`, journal: `European archives of oto-rhino-laryngology`, date: `מרץ 2026`, kind: `סקירה שיטתית` },
-    { pmid: `42552476`, he: `חסימה של העצב הלשוני-לועי מול הזרקה מקומית לשיכוך כאב אחרי כריתת שקדים בילדים`, en: `Glossopharyngeal nerve block versus tonsillar fossa ropivacaine infiltration within multimodal analgesia for pediatric post-tonsillectomy pain: a randomized controlled clinical trial`, journal: `European archives of oto-rhino-laryngology`, date: `ספטמבר 2026`, kind: `ניסוי קליני מבוקר` },
   ],
   vagus: [
     { pmid: `43021851`, he: `גירוי של העצב התועה דרך האוזן בהפרעות קוגניטיביות סביב ניתוח: ראיות קליניות ומנגנונים`, en: `Transcutaneous auricular vagus nerve stimulation in perioperative neurocognitive disorders: clinical evidence and mechanistic perspectives`, journal: `Frontiers in neurology`, date: `אוקטובר 2026`, kind: `מטה-אנליזה` },
@@ -83,11 +83,11 @@ export const RESEARCH = {
     { pmid: `42219910`, he: `ניטור עצבי במהלך ניתוח בצוואר לשמירה על העצב הנלווה ועל ענף הלסת של עצב הפנים`, en: `Intra-operative neuromonitoring and electrophysiological nerve stimulation for the spinal accessory and marginal mandibular nerve during neck dissection: a scoping review`, journal: `The Journal of laryngology and otology`, date: `אוגוסט 2026`, kind: `סקירת היקף` },
   ],
   hypoglossal: [
+    { pmid: `43045435`, he: `טיפולים חדשניים בדום נשימה חסימתי בשינה`, en: `Innovative Treatments for Obstructive Sleep Apnea`, journal: `Neurologic clinics`, date: `פברואר 2027`, kind: `סקירה` },
     { pmid: `42008810`, he: `גירוי העצב התת-לשוני לטיפול בדום נשימה בשינה: ניסוי OSPREY`, en: `Proximal Hypoglossal Nerve Stimulation for Obstructive Sleep Apnea in the OSPREY Study : A Randomized Controlled Trial`, journal: `Annals of internal medicine`, date: `יוני 2026`, kind: `ניסוי קליני מבוקר` },
     { pmid: `41690459`, he: `גירוי העצב התת-לשוני בדום נשימה בשינה: תוצאות אחרי שלוש שנים`, en: `Three-Year Outcomes of Proximal Hypoglossal Nerve Stimulation in OSA`, journal: `Chest`, date: `מאי 2026`, kind: `ניסוי קליני מבוקר` },
     { pmid: `42210598`, he: `איך גירוי העצב התת-לשוני משפיע על מדדי החמצן בשינה`, en: `Changes in Hypoxia-Related Metrics With Hypoglossal Nerve Stimulation: A Scoping Review`, journal: `The Laryngoscope`, date: `נובמבר 2026`, kind: `סקירת היקף` },
     { pmid: `40927950`, he: `פגיעה בעצב התת-לשוני ותפקידה האפשרי בקשיי בליעה שמופיעים שנים אחרי הקרנות לראש ולצוואר`, en: `Hypoglossal Neuropathy in the Pathogenesis of Fibrosis-Related Late-Radiation Associated Dysphagia: A Correlative Analysis Utilizing Electromyography to Explore the Frequency of Clinical and Subclinical Neuropathy in a Pilot Dysphagia Trial`, journal: `Head & neck`, date: `פברואר 2026`, kind: `ניסוי קליני` },
-    { pmid: `40679129`, he: `אנטומיה של העצב התת-לשוני מחוץ לגולגולת בבדיקת אולטרסאונד`, en: `Sonographic Anatomy and Imaging of the Extracranial Component of the Hypoglossal Nerve (CNXII)`, journal: `Journal of medical radiation sciences`, date: `דצמבר 2025`, kind: `סקירה` },
   ],
 };
 
@@ -103,18 +103,24 @@ export const RESEARCH_ARCHIVE = {
   ],
   trochlear: [],
   trigeminal: [
+    { pmid: `42839184`, he: `כמה יעילים ניתוחים לנוירלגיה טריגמינלית אצל חולי טרשת נפוצה?`, en: `The efficacy of surgical interventions for trigeminal neuralgia in multiple sclerosis: A systematic review`, journal: `Neurosurgical review`, date: `אוקטובר 2026`, kind: `סקירה שיטתית` },
     { pmid: `41813571`, he: `האם תחושות שמגיעות דרך העצב התלת-ראשי משפיעות על תפיסת המליחות?`, en: `Can trigeminal sensations impact saltiness perception? A mini-review`, journal: `Journal of the science of food and agriculture`, date: `אוקטובר 2026`, kind: `סקירה` },
     { pmid: `42802273`, he: `נוירלגיה טריגמינלית: כאב ובטיחות בטיפול בבלון בהשוואה לניתוח לשחרור לחץ`, en: `Pain outcomes and safety in trigeminal neuralgia: a systematic review and meta-analysis comparing percutaneous balloon compression with microvascular decompression`, journal: `Neurosurgical review`, date: `ספטמבר 2026`, kind: `מטה-אנליזה` },
   ],
   abducens: [],
-  facial: [],
+  facial: [
+    { pmid: `42517166`, he: `רעלן הבוטולינום (בוטוקס) בשיתוק פנים היקפי: סקירה שיטתית והשלכות לשיקום`, en: `Botulinum toxin in peripheral facial paralysis: systematic review and rehabilitation perspectives`, journal: `European journal of physical and rehabilitation medicine`, date: `אוגוסט 2026`, kind: `סקירה שיטתית` },
+  ],
   vestibulocochlear: [],
   glossopharyngeal: [
+    { pmid: `42552476`, he: `חסימה של העצב הלשוני-לועי מול הזרקה מקומית לשיכוך כאב אחרי כריתת שקדים בילדים`, en: `Glossopharyngeal nerve block versus tonsillar fossa ropivacaine infiltration within multimodal analgesia for pediatric post-tonsillectomy pain: a randomized controlled clinical trial`, journal: `European archives of oto-rhino-laryngology`, date: `ספטמבר 2026`, kind: `ניסוי קליני מבוקר` },
     { pmid: `41844954`, he: `ההיסטוריה של ניתוחי שחרור הלחץ על עצבים קרניאליים, מאז ג'אנטה`, en: `Historical evolution of microvascular decompression after Jannetta's establishment: Anatomical maps and physiological compasses-a narrative review`, journal: `Acta neurochirurgica`, date: `מרץ 2026`, kind: `סקירה` },
   ],
   vagus: [
     { pmid: `42826532`, he: `שפה אנטומית אחידה: למה חשוב לאחד את השמות של עצבי הגרון`, en: `Speaking the same anatomical language: standardizing laryngeal nerve terminology matters in anatomy and medicine`, journal: `Brazilian journal of otorhinolaryngology`, date: `נובמבר 2026`, kind: `סקירה` },
   ],
   accessory: [],
-  hypoglossal: [],
+  hypoglossal: [
+    { pmid: `40679129`, he: `אנטומיה של העצב התת-לשוני מחוץ לגולגולת בבדיקת אולטרסאונד`, en: `Sonographic Anatomy and Imaging of the Extracranial Component of the Hypoglossal Nerve (CNXII)`, journal: `Journal of medical radiation sciences`, date: `דצמבר 2025`, kind: `סקירה` },
+  ],
 };
