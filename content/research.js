@@ -2,7 +2,7 @@
 // נוצר מ-PubMed E-utilities (סקירות, ניסויים ומטה-אנליזות מהשנה האחרונה, באנגלית, עם תקציר).
 // הכותרות בעברית הן תרגום חופשי שלנו; הקישור מוביל למאמר המקורי.
 
-export const RESEARCH_UPDATED = `2026-11-29`;
+export const RESEARCH_UPDATED = `2026-12-06`;
 
 export const RESEARCH = {
   olfactory: [
@@ -13,11 +13,11 @@ export const RESEARCH = {
     { pmid: `42507202`, he: `הזרקת פלזמה עשירה בטסיות (PRP) לאף לטיפול באובדן ריח מתמשך: יעילות ובטיחות`, en: `Navigating the efficacy, safety and outcome of intranasal platelet-rich plasma for persistent olfactory loss: a systematic review and meta-analysis`, journal: `European archives of oto-rhino-laryngology`, date: `ספטמבר 2026`, kind: `מטה-אנליזה` },
   ],
   optic: [
+    { pmid: `43123367`, he: `היחס בין קוטר מעטפת עצב הראייה לקוטר גלגל העין באולטרסאונד ליד המיטה, להערכה של לחץ תוך-גולגולתי מוגבר בילדים`, en: `Optic nerve sheath diameter-to-eyeball transverse diameter ratio by point-of-care ultrasound for non-invasive assessment of raised intracranial pressure in children: a narrative review`, journal: `European journal of pediatrics`, date: `דצמבר 2026`, kind: `סקירה` },
     { pmid: `43077011`, he: `סיבוכים ותוצאות של ניתוח אנדוסקופי דרך האף לשחרור לחץ מעצב הראייה, בנזק לעצב שלא נגרם מחבלה`, en: `Complication rates and functional outcomes following endoscopic endonasal optic canal and orbital apex decompression procedures for non-traumatic optic neuropathy: a systematic review and single-arm meta-analysis`, journal: `Neurosurgical review`, date: `נובמבר 2026`, kind: `מטה-אנליזה` },
     { pmid: `42965719`, he: `נזק לעצב הראייה בטוקסופלזמוזיס: מאפיינים קליניים, אבחון ותוצאות`, en: `Toxoplasmosis-associated optic neuropathies: a systematic review and meta-analysis of clinical characteristics, diagnosis, and outcomes`, journal: `International ophthalmology`, date: `אוקטובר 2026`, kind: `מטה-אנליזה` },
     { pmid: `42768849`, he: `תרופות ממשפחת GLP-1 והסיכון לאוטם בעצב הראייה: השוואה בין התרופות`, en: `Comparative Risk of Nonarteritic Anterior Ischemic Optic Neuropathy Among Glucagon-Like Peptide-1 Receptor Agonists: An Integrated Safety and Mechanistic Analysis`, journal: `Diabetes, obesity & metabolism`, date: `דצמבר 2026`, kind: `מטה-אנליזה` },
     { pmid: `42242557`, he: `עדכון על הקשר בין מבנה עצב הראייה לתפקוד הראייה בגלאוקומה`, en: `Update on the structure-function relationship in glaucoma`, journal: `Survey of ophthalmology`, date: `נובמבר 2026`, kind: `סקירה` },
-    { pmid: `42697106`, he: `יעילות ובטיחות של התרופה אקוליזומאב ב-NMOSD, מחלה דלקתית של עצב הראייה וחוט השדרה`, en: `A systematic review and meta-analysis of the efficacy and safety of eculizumab in AQP4-IgG-positive neuromyelitis optica spectrum disorder`, journal: `Multiple sclerosis and related disorders`, date: `נובמבר 2026`, kind: `מטה-אנליזה` },
   ],
   oculomotor: [
     { pmid: `43022733`, he: `טיפול עדכני בשיתוק העצב השלישי: מיון בעזרת הדמיה ושיקום ניתוחי`, en: `Modern management of third nerve palsy: neuroimaging triage and surgical rehabilitation`, journal: `Frontiers in neurology`, date: `אוקטובר 2026`, kind: `סקירה` },
@@ -83,11 +83,11 @@ export const RESEARCH = {
     { pmid: `42219910`, he: `ניטור עצבי במהלך ניתוח בצוואר לשמירה על העצב הנלווה ועל ענף הלסת של עצב הפנים`, en: `Intra-operative neuromonitoring and electrophysiological nerve stimulation for the spinal accessory and marginal mandibular nerve during neck dissection: a scoping review`, journal: `The Journal of laryngology and otology`, date: `אוגוסט 2026`, kind: `סקירת היקף` },
   ],
   hypoglossal: [
+    { pmid: `43127151`, he: `השפעת מחלות לב, מחלות מטבוליות ומחלות נפש על תוצאות גירוי העצב התת-לשוני בדום נשימה חסימתי בשינה`, en: `Impact of cardiometabolic and psychiatric comorbidities on hypoglossal nerve stimulation outcomes in obstructive sleep apnea: a systematic review`, journal: `Sleep & breathing`, date: `דצמבר 2026`, kind: `סקירה שיטתית` },
     { pmid: `43097159`, he: `האנטומיה הניתוחית של התעלה התת-לשונית`, en: `Surgical anatomy of the hypoglossal canal - systematic review with meta-analysis`, journal: `Surgical and radiologic anatomy`, date: `נובמבר 2026`, kind: `מטה-אנליזה` },
     { pmid: `43045435`, he: `טיפולים חדשניים בדום נשימה חסימתי בשינה`, en: `Innovative Treatments for Obstructive Sleep Apnea`, journal: `Neurologic clinics`, date: `פברואר 2027`, kind: `סקירה` },
     { pmid: `42008810`, he: `גירוי העצב התת-לשוני לטיפול בדום נשימה בשינה: ניסוי OSPREY`, en: `Proximal Hypoglossal Nerve Stimulation for Obstructive Sleep Apnea in the OSPREY Study : A Randomized Controlled Trial`, journal: `Annals of internal medicine`, date: `יוני 2026`, kind: `ניסוי קליני מבוקר` },
     { pmid: `41690459`, he: `גירוי העצב התת-לשוני בדום נשימה בשינה: תוצאות אחרי שלוש שנים`, en: `Three-Year Outcomes of Proximal Hypoglossal Nerve Stimulation in OSA`, journal: `Chest`, date: `מאי 2026`, kind: `ניסוי קליני מבוקר` },
-    { pmid: `42210598`, he: `איך גירוי העצב התת-לשוני משפיע על מדדי החמצן בשינה`, en: `Changes in Hypoxia-Related Metrics With Hypoglossal Nerve Stimulation: A Scoping Review`, journal: `The Laryngoscope`, date: `נובמבר 2026`, kind: `סקירת היקף` },
   ],
 };
 
@@ -98,6 +98,7 @@ export const RESEARCH_ARCHIVE = {
     { pmid: `42248815`, he: `פגיעה בחוש הריח ומרכיבי התסמונת המטבולית`, en: `Olfactory Dysfunction and Metabolic Syndrome Components: A Systematic Review and Meta-Analysis`, journal: `The Laryngoscope`, date: `נובמבר 2026`, kind: `מטה-אנליזה` },
   ],
   optic: [
+    { pmid: `42697106`, he: `יעילות ובטיחות של התרופה אקוליזומאב ב-NMOSD, מחלה דלקתית של עצב הראייה וחוט השדרה`, en: `A systematic review and meta-analysis of the efficacy and safety of eculizumab in AQP4-IgG-positive neuromyelitis optica spectrum disorder`, journal: `Multiple sclerosis and related disorders`, date: `נובמבר 2026`, kind: `מטה-אנליזה` },
     { pmid: `42125905`, he: `נזק לעצב הראייה אחרי ניתוח לתיקון היפרדות רשתית: גורמי סיכון ומנגנונים`, en: `Risk factors and pathophysiological insights into optic neuropathy after rhegmatogenous retinal detachment repair: A literature review`, journal: `European journal of ophthalmology`, date: `נובמבר 2026`, kind: `סקירה` },
     { pmid: `42663284`, he: `אבחון טרשת נפוצה: איך מיושמים קריטריוני מקדונלד החדשים (2024), ומה ההשפעות הלא-מכוונות שלהם`, en: `Diagnosing multiple sclerosis: implementation and unintended effects of the 2024 McDonald criteria`, journal: `Brain`, date: `נובמבר 2026`, kind: `סקירה` },
   ],
@@ -124,6 +125,7 @@ export const RESEARCH_ARCHIVE = {
   ],
   accessory: [],
   hypoglossal: [
+    { pmid: `42210598`, he: `איך גירוי העצב התת-לשוני משפיע על מדדי החמצן בשינה`, en: `Changes in Hypoxia-Related Metrics With Hypoglossal Nerve Stimulation: A Scoping Review`, journal: `The Laryngoscope`, date: `נובמבר 2026`, kind: `סקירת היקף` },
     { pmid: `40927950`, he: `פגיעה בעצב התת-לשוני ותפקידה האפשרי בקשיי בליעה שמופיעים שנים אחרי הקרנות לראש ולצוואר`, en: `Hypoglossal Neuropathy in the Pathogenesis of Fibrosis-Related Late-Radiation Associated Dysphagia: A Correlative Analysis Utilizing Electromyography to Explore the Frequency of Clinical and Subclinical Neuropathy in a Pilot Dysphagia Trial`, journal: `Head & neck`, date: `פברואר 2026`, kind: `ניסוי קליני` },
     { pmid: `40679129`, he: `אנטומיה של העצב התת-לשוני מחוץ לגולגולת בבדיקת אולטרסאונד`, en: `Sonographic Anatomy and Imaging of the Extracranial Component of the Hypoglossal Nerve (CNXII)`, journal: `Journal of medical radiation sciences`, date: `דצמבר 2025`, kind: `סקירה` },
   ],
