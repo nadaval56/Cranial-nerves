@@ -99,6 +99,8 @@
 
 ### אברי גלעד ושיתוק בל (נובמבר 2026)
 - הדיווחים: [ynet](https://www.ynet.co.il/entertainment/article/hyvg6qo6fe), [mako](https://www.mako.co.il/news-entertainment/2026_q4/Article-7ba45b6ab60b1a1027.htm), [ice](https://www.ice.co.il/media/news/article/1136603), [ice, למחרת](https://www.ice.co.il/media/news/article/1136632). ההשערה על המסטיק היא של גלעד; mako ציינו שאין לה ביסוס רפואי.
+- עדכון ההחלמה (כ-85%, הטיפולים הנוספים וההסתייגות שלו מהם, דברי הרופאה על סטרואידים מוקדמים): [כיכר השבת, 30.11.2026](https://www.kikar.co.il/israel-news/bells-palsy-recovery-avri-gilad), לפי הראיון בתוכנית "אברי ושרקי" (קשת 12, 29.11).
+- המחקר הישראלי על סוכרת ושיתוק בל: Boldes T et al., Bell's Palsy in 11,255 Cases: Cardiometabolic Associations in a Population-Based Healthcare Database, Otolaryngol Head Neck Surg 2026;175(6):1308-1317, [PubMed 42605940](https://pubmed.ncbi.nlm.nih.gov/42605940/). 5,489,298 מבוטחי כללית, 2005-2022; היארעות כ-18 ל-100 אלף בשנה; סוכרת 21% מול 6%, aOR 1.63.
 - הסיבה לא ידועה, חשד להרפס: [סקירה ב-PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3275144/), [patient.info](https://patient.info/health/bells-palsy).
 - סטרואידים בתוך 72 שעות מקטינים החלמה חלקית: [NIHR](https://evidence.nihr.ac.uk/alert/corticosteroids-improve-recovery-rates-after-bells-palsy).
 - רוב המטופלים מחלימים בתוך שבועות עד חודשים: patient.info; גם content/nerves.js (עצב הפנים).

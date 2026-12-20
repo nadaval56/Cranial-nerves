@@ -2,7 +2,7 @@
 // נוצר מ-PubMed E-utilities (סקירות, ניסויים ומטה-אנליזות מהשנה האחרונה, באנגלית, עם תקציר).
 // הכותרות בעברית הן תרגום חופשי שלנו; הקישור מוביל למאמר המקורי.
 
-export const RESEARCH_UPDATED = `2026-12-13`;
+export const RESEARCH_UPDATED = `2026-12-20`;
 
 export const RESEARCH = {
   olfactory: [
@@ -13,11 +13,11 @@ export const RESEARCH = {
     { pmid: `42507202`, he: `הזרקת פלזמה עשירה בטסיות (PRP) לאף לטיפול באובדן ריח מתמשך: יעילות ובטיחות`, en: `Navigating the efficacy, safety and outcome of intranasal platelet-rich plasma for persistent olfactory loss: a systematic review and meta-analysis`, journal: `European archives of oto-rhino-laryngology`, date: `ספטמבר 2026`, kind: `מטה-אנליזה` },
   ],
   optic: [
+    { pmid: `43181705`, he: `קוטר מעטפת עצב הראייה לחיזוי המצב הנוירולוגי אחרי דום לב`, en: `Optic nerve sheath diameter for predicting neurological outcomes after cardiac arrest: a systematic review and meta-analysis`, journal: `BMC emergency medicine`, date: `ספטמבר 2026`, kind: `מטה-אנליזה` },
     { pmid: `43123367`, he: `היחס בין קוטר מעטפת עצב הראייה לקוטר גלגל העין באולטרסאונד ליד המיטה, להערכה של לחץ תוך-גולגולתי מוגבר בילדים`, en: `Optic nerve sheath diameter-to-eyeball transverse diameter ratio by point-of-care ultrasound for non-invasive assessment of raised intracranial pressure in children: a narrative review`, journal: `European journal of pediatrics`, date: `דצמבר 2026`, kind: `סקירה` },
     { pmid: `43077011`, he: `סיבוכים ותוצאות של ניתוח אנדוסקופי דרך האף לשחרור לחץ מעצב הראייה, בנזק לעצב שלא נגרם מחבלה`, en: `Complication rates and functional outcomes following endoscopic endonasal optic canal and orbital apex decompression procedures for non-traumatic optic neuropathy: a systematic review and single-arm meta-analysis`, journal: `Neurosurgical review`, date: `נובמבר 2026`, kind: `מטה-אנליזה` },
     { pmid: `42965719`, he: `נזק לעצב הראייה בטוקסופלזמוזיס: מאפיינים קליניים, אבחון ותוצאות`, en: `Toxoplasmosis-associated optic neuropathies: a systematic review and meta-analysis of clinical characteristics, diagnosis, and outcomes`, journal: `International ophthalmology`, date: `אוקטובר 2026`, kind: `מטה-אנליזה` },
     { pmid: `42768849`, he: `תרופות ממשפחת GLP-1 והסיכון לאוטם בעצב הראייה: השוואה בין התרופות`, en: `Comparative Risk of Nonarteritic Anterior Ischemic Optic Neuropathy Among Glucagon-Like Peptide-1 Receptor Agonists: An Integrated Safety and Mechanistic Analysis`, journal: `Diabetes, obesity & metabolism`, date: `דצמבר 2026`, kind: `מטה-אנליזה` },
-    { pmid: `42242557`, he: `עדכון על הקשר בין מבנה עצב הראייה לתפקוד הראייה בגלאוקומה`, en: `Update on the structure-function relationship in glaucoma`, journal: `Survey of ophthalmology`, date: `נובמבר 2026`, kind: `סקירה` },
   ],
   oculomotor: [
     { pmid: `43022733`, he: `טיפול עדכני בשיתוק העצב השלישי: מיון בעזרת הדמיה ושיקום ניתוחי`, en: `Modern management of third nerve palsy: neuroimaging triage and surgical rehabilitation`, journal: `Frontiers in neurology`, date: `אוקטובר 2026`, kind: `סקירה` },
@@ -69,11 +69,11 @@ export const RESEARCH = {
     { pmid: `40987863`, he: `שוואנומה (גידול שפיר במעטפת העצב) של העצב הלשוני-לועי: ביטויים וטיפול`, en: `An overview on manifestation and management of glossopharyngeal schwannoma: a systematic review`, journal: `European archives of oto-rhino-laryngology`, date: `מרץ 2026`, kind: `סקירה שיטתית` },
   ],
   vagus: [
+    { pmid: `43208963`, he: `גירוי העצב התועה בדלקת מפרקים שגרונית: סקירה של הראיות הקליניות מהעשור האחרון`, en: `Vagus nerve stimulation in rheumatoid arthritis: a systematic literature review of the clinical evidence from the past decade`, journal: `Reumatismo`, date: `דצמבר 2026`, kind: `סקירה שיטתית` },
     { pmid: `43152622`, he: `השפעות מיידיות וארוכות טווח של גירוי לא פולשני של העצב התועה על תפקוד היד אחרי שבץ`, en: `Immediate and Long-Term Effects of Noninvasive Vagus Nerve Stimulation on Upper Extremity Function in Stroke Patients: A Systematic Review and Meta-analysis`, journal: `American journal of physical medicine & rehabilitation`, date: `אוקטובר 2026`, kind: `מטה-אנליזה` },
     { pmid: `43021851`, he: `גירוי של העצב התועה דרך האוזן בהפרעות קוגניטיביות סביב ניתוח: ראיות קליניות ומנגנונים`, en: `Transcutaneous auricular vagus nerve stimulation in perioperative neurocognitive disorders: clinical evidence and mechanistic perspectives`, journal: `Frontiers in neurology`, date: `אוקטובר 2026`, kind: `מטה-אנליזה` },
     { pmid: `42705023`, he: `גירוי העצב התועה בילדים עם תסמונת לנוקס-גאסטו (סוג קשה של אפילפסיה)`, en: `Vagus nerve stimulation in pediatric patients with Lennox-Gastaut syndrome: a systematic review`, journal: `Epilepsy & behavior`, date: `דצמבר 2026`, kind: `סקירה שיטתית` },
     { pmid: `42385861`, he: `גירוי העצב התועה דרך העור בדיכאון קשה: ההשפעה על המוטיבציה`, en: `Transcutaneous vagus nerve stimulation enhances reward-effort efficiency in severe major depressive disorder`, journal: `Journal of affective disorders`, date: `נובמבר 2026`, kind: `ניסוי קליני מבוקר` },
-    { pmid: `42826854`, he: `גירוי העצב התועה דרך האוזן בתדר 40 הרץ משפר זיכרון מילולי במבוגרים בריאים`, en: `40 Hz transcutaneous auricular vagus nerve stimulation enhances verbal free recall in healthy adults by modulating frontal theta oscillations`, journal: `NeuroImage`, date: `נובמבר 2026`, kind: `ניסוי קליני מבוקר` },
   ],
   accessory: [
     { pmid: `42924661`, he: `שיקום אחרי פגיעה בעצב הנלווה ובכתף בעקבות ניתוח בצוואר לסרטן ראש וצוואר`, en: `Rehabilitation of Spinal Accessory Nerve Injury and Shoulder Dysfunction Following Neck Dissection for Head and Neck Cancer: A Narrative Review`, journal: `Journal of functional morphology and kinesiology`, date: `ספטמבר 2026`, kind: `סקירה` },
@@ -83,11 +83,11 @@ export const RESEARCH = {
     { pmid: `42219910`, he: `ניטור עצבי במהלך ניתוח בצוואר לשמירה על העצב הנלווה ועל ענף הלסת של עצב הפנים`, en: `Intra-operative neuromonitoring and electrophysiological nerve stimulation for the spinal accessory and marginal mandibular nerve during neck dissection: a scoping review`, journal: `The Journal of laryngology and otology`, date: `אוגוסט 2026`, kind: `סקירת היקף` },
   ],
   hypoglossal: [
+    { pmid: `43210065`, he: `גירוי העצב התת-לשוני בדום נשימה חסימתי בשינה: מדריך לרופאים`, en: `Hypoglossal Nerve Stimulation for Obstructive Sleep Apnea: A Clinician's Guide`, journal: `Rhode Island medical journal`, date: `ינואר 2027`, kind: `סקירה` },
     { pmid: `43127151`, he: `השפעת מחלות לב, מחלות מטבוליות ומחלות נפש על תוצאות גירוי העצב התת-לשוני בדום נשימה חסימתי בשינה`, en: `Impact of cardiometabolic and psychiatric comorbidities on hypoglossal nerve stimulation outcomes in obstructive sleep apnea: a systematic review`, journal: `Sleep & breathing`, date: `דצמבר 2026`, kind: `סקירה שיטתית` },
     { pmid: `43097159`, he: `האנטומיה הניתוחית של התעלה התת-לשונית`, en: `Surgical anatomy of the hypoglossal canal - systematic review with meta-analysis`, journal: `Surgical and radiologic anatomy`, date: `נובמבר 2026`, kind: `מטה-אנליזה` },
     { pmid: `43045435`, he: `טיפולים חדשניים בדום נשימה חסימתי בשינה`, en: `Innovative Treatments for Obstructive Sleep Apnea`, journal: `Neurologic clinics`, date: `פברואר 2027`, kind: `סקירה` },
     { pmid: `42008810`, he: `גירוי העצב התת-לשוני לטיפול בדום נשימה בשינה: ניסוי OSPREY`, en: `Proximal Hypoglossal Nerve Stimulation for Obstructive Sleep Apnea in the OSPREY Study : A Randomized Controlled Trial`, journal: `Annals of internal medicine`, date: `יוני 2026`, kind: `ניסוי קליני מבוקר` },
-    { pmid: `41690459`, he: `גירוי העצב התת-לשוני בדום נשימה בשינה: תוצאות אחרי שלוש שנים`, en: `Three-Year Outcomes of Proximal Hypoglossal Nerve Stimulation in OSA`, journal: `Chest`, date: `מאי 2026`, kind: `ניסוי קליני מבוקר` },
   ],
 };
 
@@ -98,6 +98,7 @@ export const RESEARCH_ARCHIVE = {
     { pmid: `42248815`, he: `פגיעה בחוש הריח ומרכיבי התסמונת המטבולית`, en: `Olfactory Dysfunction and Metabolic Syndrome Components: A Systematic Review and Meta-Analysis`, journal: `The Laryngoscope`, date: `נובמבר 2026`, kind: `מטה-אנליזה` },
   ],
   optic: [
+    { pmid: `42242557`, he: `עדכון על הקשר בין מבנה עצב הראייה לתפקוד הראייה בגלאוקומה`, en: `Update on the structure-function relationship in glaucoma`, journal: `Survey of ophthalmology`, date: `נובמבר 2026`, kind: `סקירה` },
     { pmid: `42697106`, he: `יעילות ובטיחות של התרופה אקוליזומאב ב-NMOSD, מחלה דלקתית של עצב הראייה וחוט השדרה`, en: `A systematic review and meta-analysis of the efficacy and safety of eculizumab in AQP4-IgG-positive neuromyelitis optica spectrum disorder`, journal: `Multiple sclerosis and related disorders`, date: `נובמבר 2026`, kind: `מטה-אנליזה` },
     { pmid: `42125905`, he: `נזק לעצב הראייה אחרי ניתוח לתיקון היפרדות רשתית: גורמי סיכון ומנגנונים`, en: `Risk factors and pathophysiological insights into optic neuropathy after rhegmatogenous retinal detachment repair: A literature review`, journal: `European journal of ophthalmology`, date: `נובמבר 2026`, kind: `סקירה` },
     { pmid: `42663284`, he: `אבחון טרשת נפוצה: איך מיושמים קריטריוני מקדונלד החדשים (2024), ומה ההשפעות הלא-מכוונות שלהם`, en: `Diagnosing multiple sclerosis: implementation and unintended effects of the 2024 McDonald criteria`, journal: `Brain`, date: `נובמבר 2026`, kind: `סקירה` },
@@ -123,11 +124,13 @@ export const RESEARCH_ARCHIVE = {
     { pmid: `41844954`, he: `ההיסטוריה של ניתוחי שחרור הלחץ על עצבים קרניאליים, מאז ג'אנטה`, en: `Historical evolution of microvascular decompression after Jannetta's establishment: Anatomical maps and physiological compasses-a narrative review`, journal: `Acta neurochirurgica`, date: `מרץ 2026`, kind: `סקירה` },
   ],
   vagus: [
+    { pmid: `42826854`, he: `גירוי העצב התועה דרך האוזן בתדר 40 הרץ משפר זיכרון מילולי במבוגרים בריאים`, en: `40 Hz transcutaneous auricular vagus nerve stimulation enhances verbal free recall in healthy adults by modulating frontal theta oscillations`, journal: `NeuroImage`, date: `נובמבר 2026`, kind: `ניסוי קליני מבוקר` },
     { pmid: `42867124`, he: `שיטות גירוי עצבי לשיקום התנועה אחרי שבץ: עדכון 2026`, en: `Current and emerging neuromodulation techniques for motor recovery after ischemic stroke: a 2026 update`, journal: `Expert review of neurotherapeutics`, date: `נובמבר 2026`, kind: `סקירה` },
     { pmid: `42826532`, he: `שפה אנטומית אחידה: למה חשוב לאחד את השמות של עצבי הגרון`, en: `Speaking the same anatomical language: standardizing laryngeal nerve terminology matters in anatomy and medicine`, journal: `Brazilian journal of otorhinolaryngology`, date: `נובמבר 2026`, kind: `סקירה` },
   ],
   accessory: [],
   hypoglossal: [
+    { pmid: `41690459`, he: `גירוי העצב התת-לשוני בדום נשימה בשינה: תוצאות אחרי שלוש שנים`, en: `Three-Year Outcomes of Proximal Hypoglossal Nerve Stimulation in OSA`, journal: `Chest`, date: `מאי 2026`, kind: `ניסוי קליני מבוקר` },
     { pmid: `42210598`, he: `איך גירוי העצב התת-לשוני משפיע על מדדי החמצן בשינה`, en: `Changes in Hypoxia-Related Metrics With Hypoglossal Nerve Stimulation: A Scoping Review`, journal: `The Laryngoscope`, date: `נובמבר 2026`, kind: `סקירת היקף` },
     { pmid: `40927950`, he: `פגיעה בעצב התת-לשוני ותפקידה האפשרי בקשיי בליעה שמופיעים שנים אחרי הקרנות לראש ולצוואר`, en: `Hypoglossal Neuropathy in the Pathogenesis of Fibrosis-Related Late-Radiation Associated Dysphagia: A Correlative Analysis Utilizing Electromyography to Explore the Frequency of Clinical and Subclinical Neuropathy in a Pilot Dysphagia Trial`, journal: `Head & neck`, date: `פברואר 2026`, kind: `ניסוי קליני` },
     { pmid: `40679129`, he: `אנטומיה של העצב התת-לשוני מחוץ לגולגולת בבדיקת אולטרסאונד`, en: `Sonographic Anatomy and Imaging of the Extracranial Component of the Hypoglossal Nerve (CNXII)`, journal: `Journal of medical radiation sciences`, date: `דצמבר 2025`, kind: `סקירה` },
